@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    android:orientation="vertical"
+    android:padding="50dp">
+
+    <EditText
+        android:id="@+id/edit_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="16dp"
+        android:shadowColor="@color/dark"
+        android:textColor="@color/light"
+        android:textSize="20sp"
+        android:fontFamily="sans-serif-medium"
+        android:textAllCaps="true"
+        android:gravity="center"
+        android:hint="Name" />
+
+    <EditText
+        android:id="@+id/edit_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:shadowColor="@color/dark"
+        android:textColor="@color/light"
+        android:textSize="20sp"
+        android:fontFamily="sans-serif-medium"
+        android:textAllCaps="true"
+        android:gravity="center"
+        android:hint="Description" />
+
+    <EditText
+        android:id="@+id/edit_price"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:shadowColor="@color/dark"
+        android:textColor="@color/light"
+        android:textSize="20sp"
+        android:fontFamily="sans-serif-medium"
+        android:textAllCaps="true"
+        android:gravity="center"
+        android:inputType="number"
+        android:imeOptions="actionDone"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:hint="Price" />
+
+    <Button
+        android:id="@+id/button_save"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:layout_gravity="center"
+        android:backgroundTint="@color/light"
+        android:textColor="@color/dark"
+        android:textSize="20sp"
+        android:fontFamily="sans-serif-medium"
+        android:textAllCaps="true"
+        android:gravity="center"
+        android:text="Save" />
+
+</LinearLayout>

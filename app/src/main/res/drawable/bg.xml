@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Top → Bottom gradient (angles must be multiples of 45) -->
+    <gradient
+        android:type="linear"
+        android:angle="90"
+        android:startColor="#051F20"
+        android:centerColor="#235347"
+        android:endColor="#DAF1DE"
+        android:dither="true" />
+</shape>
